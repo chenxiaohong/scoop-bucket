@@ -1,16 +1,16 @@
 {
-    "version": "0.4.1",
+    "version": "0.4.2",
     "description": "An offline-first photo manager for large local libraries.",
     "homepage": "https://github.com/julyx10/lap",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/julyx10/lap/releases/download/v0.4.1/Lap_0.4.1_x64_en-US.msi",
-            "hash": "402c6c678dea391c190746c301d342ee69648bb6ec0ccc03391648719748d30f"
+            "url": "https://github.com/julyx10/lap/releases/download/v0.4.2/Lap_0.4.2_x64_en-US.msi",
+            "hash": "3bb41eff27f920596d2ec4cced3a77156a950b11c1464dea74f8cc1a7790045f"
         },
         "arm64": {
-            "url": "https://github.com/julyx10/lap/releases/download/v0.4.1/Lap_0.4.1_arm64_en-US.msi",
-            "hash": "5470a38c6b6a4bc983e46a75fd4017992a656071afbe47976482f4964b5cabd0"
+            "url": "https://github.com/julyx10/lap/releases/download/v0.4.2/Lap_0.4.2_arm64_en-US.msi",
+            "hash": "ec03d9ff428a3187ad933641ea0554f3ac98bde93251e9c2aab6c6f2555c5301"
         }
     },
     "extract_dir": "PFiles\\Lap",
