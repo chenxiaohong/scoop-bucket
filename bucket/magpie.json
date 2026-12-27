@@ -1,16 +1,16 @@
 {
-    "version": "0.1.7821",
+    "version": "0.1.7845",
     "description": "A local gateway that pools AI subscription plans and routes them to coding agents.",
     "homepage": "https://github.com/yetone/magpie",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7821/magpie-windows-amd64.exe#/magpie.exe",
-            "hash": "9c75221c682396d46fd3238475b7c363eadb332f3a30dac07bc1dbc59707df09"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7845/magpie-windows-amd64.exe#/magpie.exe",
+            "hash": "e5266c822e15711e4c38bd84c0c4953455d071225c5b730b70750f113567db44"
         },
         "arm64": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7821/magpie-windows-arm64.exe#/magpie.exe",
-            "hash": "a05d1359674ceed14a5dd6e5e01b48181d3ecb8aef4b47760abd227659713650"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.7845/magpie-windows-arm64.exe#/magpie.exe",
+            "hash": "ca6a7ea3b23d10728f145f94410baf332cf636cded617a282e39a39b71803470"
         }
     },
     "bin": "magpie.exe",
