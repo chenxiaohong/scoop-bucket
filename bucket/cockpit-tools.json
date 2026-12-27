@@ -1,12 +1,12 @@
 {
-    "version": "1.6.9",
+    "version": "1.7.0",
     "description": "Universal AI IDE account manager for Antigravity, Codex, GitHub Copilot, Windsurf, Kiro, Cursor, Gemini CLI and more.",
     "homepage": "https://github.com/jlcodes99/cockpit-tools",
     "license": "CC-BY-NC-SA-4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/jlcodes99/cockpit-tools/releases/download/v1.6.9/Cockpit.Tools_1.6.9_x64-setup.exe#/dl.7z",
-            "hash": "506c8dd2ec0382488c513fe9116f5345b77629d4c37d4970c2e0fe8f26687217"
+            "url": "https://github.com/jlcodes99/cockpit-tools/releases/download/v1.7.0/Cockpit.Tools_1.7.0_x64-setup.exe#/dl.7z",
+            "hash": "21dc93f99c01165b65ed0d930412f7ac66d74e6f55e9eb280efa8ec87057b003"
         }
     },
     "installer": {
